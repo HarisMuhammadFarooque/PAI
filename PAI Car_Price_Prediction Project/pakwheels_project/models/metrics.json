@@ -1,0 +1,65 @@
+{
+  "test": {
+    "Linear Regression": {
+      "MAE (PKR)": 763317.6424,
+      "RMSE (PKR)": 3502054.5773,
+      "R2": 0.7194,
+      "R2 (log price)": 0.9231,
+      "Median % error": 9.5419,
+      "Within 20%": 78.9491
+    },
+    "Random Forest": {
+      "MAE (PKR)": 427751.8432,
+      "RMSE (PKR)": 2406249.3275,
+      "R2": 0.8675,
+      "R2 (log price)": 0.9558,
+      "Median % error": 5.7527,
+      "Within 20%": 88.6283
+    }
+  },
+  "train": {
+    "Linear Regression": {
+      "MAE (PKR)": 737830.0363,
+      "RMSE (PKR)": 2999410.6927,
+      "R2": 0.7612,
+      "R2 (log price)": 0.9224,
+      "Median % error": 9.626,
+      "Within 20%": 78.8606
+    },
+    "Random Forest": {
+      "MAE (PKR)": 156756.8944,
+      "RMSE (PKR)": 769554.2966,
+      "R2": 0.9843,
+      "R2 (log price)": 0.9937,
+      "Median % error": 2.1435,
+      "Within 20%": 98.0559
+    }
+  },
+  "cross_validation_mean": {
+    "Linear Regression": {
+      "MAE (PKR)": 782444.9631,
+      "RMSE (PKR)": 3208006.054,
+      "R2": 0.7266,
+      "R2 (log price)": 0.9136,
+      "Median % error": 9.9665,
+      "Within 20%": 77.7987
+    },
+    "Random Forest": {
+      "MAE (PKR)": 435834.1064,
+      "RMSE (PKR)": 1801081.6896,
+      "R2": 0.9125,
+      "R2 (log price)": 0.9527,
+      "Median % error": 5.9046,
+      "Within 20%": 87.9259
+    }
+  },
+  "n_train": 36160,
+  "n_test": 9040,
+  "rf_params": {
+    "n_estimators": 100,
+    "min_samples_leaf": 1,
+    "max_features": 0.4,
+    "n_jobs": -1,
+    "random_state": 42
+  }
+}

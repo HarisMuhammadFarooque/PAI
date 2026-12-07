@@ -1,0 +1,8 @@
+step,rows_removed,rows_left,pct_removed_of_raw
+Raw data,0,48189,0.0
+Drop junk titles (scrape errors),13,48176,0.03
+Remove duplicate / re-posted listings,757,47419,1.57
+Remove listings with price = 0,464,46955,0.96
+Remove impossible mileage values,1463,45492,3.04
+Remove impossible engine capacities,51,45441,0.11
+Remove price outliers (vs same model & age group),241,45200,0.5
